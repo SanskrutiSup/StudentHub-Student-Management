@@ -175,10 +175,15 @@ The following workflows were tested manually:
 ![Student Records](screenshots/student-records.png)
 
 ## AI Development Experience
+## AI Tool Usage – Code0
 
-Code0 was installed and configured in Visual Studio Code. GitHub Copilot CLI setup was attempted, but the CLI download encountered a network connection error.
+Code0 was installed as a Visual Studio Code extension and signed in successfully. However, its required GitHub Copilot CLI dependency could not be configured because the CLI download encountered a network connection error.
 
-The following section will document 3–5 actual Code0-assisted development activities, including the prompts used, independent verification and final outcomes, after Code0 is successfully operational.
+As a result, Code0-assisted development activities could not be completed during this project.
+
+The application was developed and tested independently. All major features, including student creation, editing, deletion, search, filtering, and MongoDB persistence, were manually verified.
+
+No Code0-assisted activities are claimed because the tool was not operational.
 
 ## Future Improvements
 
