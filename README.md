@@ -166,12 +166,13 @@ The following workflows were tested manually:
 
 ## Screenshots
 
-Add screenshots of the following:
+## Screenshots
 
-1. Dashboard
-2. Add Student Form
-3. Student Records Table
-4. Search and Course Filter
+### Dashboard
+![StudentHub Dashboard](screenshots/dashboard.png)
+
+### Student Records
+![Student Records](screenshots/student-records.png)
 
 ## AI Development Experience
 
